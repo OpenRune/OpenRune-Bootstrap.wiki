@@ -6,10 +6,10 @@ Here's how you can define the FTP settings:
 
 ```kotlin
 ftp {
-        ftpServer = "openrune.com"
-        ftpUser = "clientnew@valorrsps.com"
-        ftpPassword = System.getenv("FTP_PASSWORD") ?: ""
-    }
+    ftpServer = "openrune.com"
+    ftpUser = "client"
+    ftpPassword = System.getenv("FTP_PASSWORD") ?: ""
+}
 ```
 ### Additional Notes
 
