@@ -14,4 +14,10 @@ configure<BootstrapPluginExtension> {
         // Specify the GitHub repository URL where the files will be uploaded
         repoURL = "https://github.com/OpenRune/hosting.git"
     }
-}
+} 
+```
+
+### Additional Notes
+
+* Ensure that the GitHub token (GH_TOKEN) is set in your environment variables to avoid hardcoding sensitive information in your build scripts.
+* The repoURL should point to the exact repository on GitHub where you want to upload or manage files through automated scripts.
