@@ -93,5 +93,5 @@ These properties help tailor the building and deployment process to suit your sp
 
 You can find more detailed configurations and explanations for FTP and GitHub settings on their respective new wiki pages:
 
-- [Configure GitHub Settings](https://example.com/configure-github-settings)
-- [Configure FTP Settings](https://example.com/configure-ftp-settings)
+- [Configure GitHub Settings](https://github.com/OpenRune/OpenRune-Bootstrap/wiki/Github)
+- [Configure FTP Settings](https://github.com/OpenRune/OpenRune-Bootstrap/wiki/FTP)
