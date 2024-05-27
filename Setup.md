@@ -37,7 +37,7 @@ Add the plugin to your \`build.gradle\` file:
 
 ```kotlin
 plugins {
-    id("dev.openrune.bootstrap") version "1.2"
+    id("dev.openrune.bootstrap") version "1.3"
 }
 ```
 
@@ -45,7 +45,7 @@ plugins {
 
 ```groovy
 plugins {
-    id 'dev.openrune.bootstrap' version '1.2'
+    id 'dev.openrune.bootstrap' version '1.3'
 }
 ```
 
